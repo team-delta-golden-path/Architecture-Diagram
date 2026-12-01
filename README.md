@@ -1,0 +1,1 @@
+![Linkly Golden Path architecture diagram](Linkly-golden-path%20-%20Architecture%20Diagram.png)
