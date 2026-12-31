@@ -1,8 +1,12 @@
-# Architecture Diagram
+<p align="center">
+  <img src="assets/banner.png" alt="Architecture Diagram" width="100%">
+</p>
 
 One picture of the whole Linkly platform, from a developer's request to a live service on AWS. It shows a new engineer how the workflows, pipelines and AWS resources fit together before they read any code.
 
-![Linkly Golden Path architecture diagram](Linkly-golden-path%20-%20Architecture%20Diagram.jpeg)
+[![Linkly Golden Path architecture diagram](assets/architecture-diagram.png)](Linkly-golden-path%20-%20Architecture%20Diagram.jpeg)
+
+Select the picture to open it at full size.
 
 ## How it works
 
